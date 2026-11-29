@@ -4,7 +4,7 @@ Today i learned some file handling! i learned that we use the `with()` block wit
     with open("journal.txt", "a") as f:
         f.write(f"{now} --- {statement}\n") 
 
-I also attemped a CSES practice question called "Weird Algorithm" and got stuck for some reason, oh well, bbetter luck next time i guess. I'm kind of said and guilt-ridden though. Anyways, i'll try some gaming to cool my mind off today, bye now! And oh, forgot the bug, here's the code i used Haim (i'm writing to myself):
+I also attempted a CSES practice question called "Weird Algorithm" and got stuck for some reason, oh well, better luck next time i guess. I'm kind of sad and guilt-ridden though. Anyways, i'll try some gaming to cool my mind off today, bye now! And oh, forgot the bug, here's the code i used Haim (i'm writing to myself):
 
 n = int(input("Enter any number (1 - 1 million): ")) 
 while n != 1:
